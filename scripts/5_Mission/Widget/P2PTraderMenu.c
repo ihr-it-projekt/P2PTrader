@@ -552,9 +552,19 @@ class P2PTraderMenu extends P2PTraderScriptedMenu {
 
     override void Update(float timeslice) {
         super.Update(timeslice);
-        if(GetUApi() && GetUApi().GetInputByName("UAUIBack").LocalPress()) {
+        if(IsBackPressed()) {
             GetGame().GetUIManager().HideScriptedMenu(this);
         }
+    }
+
+    private bool IsBackPressed() {
+        if(GetUApi() && GetUApi().GetInputByID(UAUIBack).LocalPress()) return true;
+        // since 1.30 UAUIBack never fires for menus opened via ShowScriptedMenu, read the raw key instead
+        if(KeyState(KeyCode.KC_ESCAPE)) {
+            ClearKey(KeyCode.KC_ESCAPE);
+            return true;
+        }
+        return false;
     }
 
     bool IsInitialized() {
