@@ -31,7 +31,7 @@ I investigate a lot of time in modding of DayZ. If you want to support me, write
 
 Many thanks to Sense². He helped me to make my first steps in mod development and took time to give me feedback.
 
-Thanks to the community of https://rasselbande-gaming.com . Here I was able to publish and test my mods.
+Thanks to the community of rasselbande. Here I was able to publish and test my mods.
 
 [h2]Discord[/h2]
 https://discord.gg/mUZsvup3Sx
@@ -104,7 +104,7 @@ DO NOT COPY THIS. IT WILL AUTOMATICALLY CREATED AT FIRST SERVER START
 }[/code]
 
 7.2 P2PTraderItemsConfig.json
-This file contain the items that can be used in "create offer" view that a player want to have. The file is empty when you start the server. You can replace this file with the P2PTraderItemsConfig.json or you can generate one from your types.xml with the online converter: https://dayz-p2ptrader.com/types-xml-converter
+This file contain the items that can be used in "create offer" view that a player want to have. The file is empty when you start the server. You can replace this file with the P2PTraderItemsConfig.json or you can generate one from your types.xml with the online converter: https://p2ptrader.themodbase.com/types-xml-converter
 
 7.3 P2PTraderStock.json
 This file works as a database. Here are stored any market offers and bids. I don´t recommend to edit this file manually. It can happen that you destroy the file.
